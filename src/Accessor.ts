@@ -33,6 +33,7 @@ export const variableMap = {
     columnNumbers: 1,
     selectedText: 1,
     wordUnderCursor: 1,
+    selectedTextOrWordUnderCursor: 1,
     clipboardText: 1,
     selectedTextList: 1,
     selectedTextSection: 1,

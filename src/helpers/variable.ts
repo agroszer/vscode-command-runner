@@ -244,6 +244,11 @@ export default () => cache({
         return '';
     },
 
+    /* 当前选择的文字内容或光标所在单词 */
+    selectedTextOrWordUnderCursor(): string {
+        return this.selectedText() || this.wordUnderCursor();
+    },
+
     /* 剪贴板文本内容 */
     clipboardText(): Thenable<string> {
         return vscode.env.clipboard.readText();
